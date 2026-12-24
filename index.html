@@ -1,87 +1,114 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
-        rel="stylesheet">
-    <title>freecode</title>
-    <link rel="stylesheet" href="styles.css" />
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Freecode | Free coding classes for kids</title>
+    <meta name="description" content="Learn Scratch, Python and STEM skills at free, student-led coding classes for kids in Howard County, Maryland.">
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js"></script>
 </head>
-
 <body>
-    <nav>
-        <a href="index.html">
-            <span id="icon">
-                <svg height="45" viewBox="0 0 26 21" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path fill-rule="evenodd" clip-rule="evenodd"
-                        d="M12.7179 20.6666L0 7.9487L7.9487 0L12.7179 4.76922L17.4871 0L25.4358 7.9487L12.7179 20.6666ZM7.9487 3.17948L3.17948 7.9487L7.9487 12.7179L9.53844 11.1282L6.35896 7.9487L9.53844 4.76922L7.9487 3.17948ZM17.4871 3.17948L15.8974 4.76922L19.0769 7.9487L15.8974 11.1282L17.4871 12.7179L22.2564 7.9487L17.4871 3.17948Z"
-                        fill="black" />
-                </svg>
-
-            </span>
-        </a>
-        <a href="index.html" id="navbar-brand-text">
-            <span>
-                <p><b>freecode</b></p>
-            </span>
-        </a>
-        <div class="header-text" style="font-size: 27px;">
-            <a href="about.html">
-                <span>&lt; about &gt;</span>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-bar">
+            <a class="brand" href="index.html" aria-label="Freecode home">
+                <img src="assets/mark.svg" width="40" height="32" alt="">
+                freecode
             </a>
-            <a href="team.html">
-                <span>&lt; team &gt;</span>
-            </a>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSelJuT7Al6Qq04WsKetG44S-pesUxX_6uuuZqAX6NOgiJQ4fA/viewform?usp=dialog"
-                target="_blank">
-                <span>&lt; sign up &gt;</span>
-            </a>
-            <a href="contact.html">
-                <span>&lt; contact &gt;</span>
-            </a>
-            <a href="FAQ.html">
-                <span>&lt; faq &gt;</span>
-            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
+                Menu <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <nav id="navigation" aria-label="Main">
+                <div class="nav-links">
+                    <a href="index.html" aria-current="page">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="team.html">Team</a>
+                    <a href="FAQ.html">FAQ</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+                        <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13.3A9.3 9.3 0 0 1 10.7 3 9.1 9.1 0 1 0 21 13.3Z"/></svg>
+                        <svg class="sun" aria-hidden="true" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3m11.4 11.4L20 20M4 20l2.3-2.3M17.7 6.3 20 4"/>
+                        </svg>
+                        <span>Dark mode</span>
+                    </button>
+                    <a class="button button-small" href="https://docs.google.com/forms/d/e/1FAIpQLSelJuT7Al6Qq04WsKetG44S-pesUxX_6uuuZqAX6NOgiJQ4fA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">
+                        Sign up <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                    </a>
+                </div>
+            </nav>
         </div>
-        <button class="hamburger-menu" aria-label="Toggle navigation">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </button>
-    </nav>
+    </header>
 
-    <div class="mobile-nav">
-        <a href="about.html"><span>&lt; about &gt;</span></a>
-        <a href="team.html"><span>&lt; team &gt;</span></a>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSelJuT7Al6Qq04WsKetG44S-pesUxX_6uuuZqAX6NOgiJQ4fA/viewform?usp=dialog"
-            target="_blank"><span>&lt; sign up &gt;</span></a>
-        <a href="contact.html"><span>&lt; contact &gt;</span></a>
-        <a href="FAQ.html"><span>&lt; faq &gt;</span></a>
-    </div>
+    <main id="main" tabindex="-1">
+        <section class="wrap hero">
+            <div class="hero-copy">
+                <p class="eyebrow">
+                    <svg class="pin" aria-hidden="true" viewBox="0 0 16 20">
+                        <path fill-rule="evenodd" d="M4 0h8v2h2v2h2v7h-2v2h-2v2h-2v3H9v2H7v-2H6v-3H4v-2H2v-2H0V4h2V2h2zM6 5v4h4V5z"/>
+                    </svg>
+                    Howard County, MD
+                </p>
+                <h1>Learn to code.<br>For free.</h1>
+                <p class="lead">Freecode is a student-run nonprofit offering hands-on coding and STEM classes for kids at local libraries.</p>
+                <div class="actions">
+                    <button class="button join-class" type="button" aria-disabled="true" aria-describedby="class-tooltip">
+                        Join a class
+                        <svg class="info-icon" viewBox="0 0 20 20" aria-hidden="true">
+                            <path fill-rule="evenodd" d="M1 1h18v18H1zm1.5 1.5v15h15v-15zM9 5h2v2H9zm-1 4h3v5h2v1H7v-1h2v-4H8z"/>
+                        </svg>
+                    </button>
+                    <span id="class-tooltip" role="tooltip">Classes aren't currently being held.</span>
+                    <a class="button button-outline" href="about.html">
+                        Learn more <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h20m-8-8 8 8-8 8"/></svg>
+                    </a>
+                </div>
+            </div>
+            <img class="computer" src="assets/computer.webp" width="1402" height="1122" fetchpriority="high" alt="">
+        </section>
 
-    <div id="signup-container">
-        <div class="horizontal">
-            <svg height="135" viewBox="0 0 26 21" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path fill-rule="evenodd" clip-rule="evenodd"
-                    d="M12.7179 20.6666L0 7.9487L7.9487 0L12.7179 4.76922L17.4871 0L25.4358 7.9487L12.7179 20.6666ZM7.9487 3.17948L3.17948 7.9487L7.9487 12.7179L9.53844 11.1282L6.35896 7.9487L9.53844 4.76922L7.9487 3.17948ZM17.4871 3.17948L15.8974 4.76922L19.0769 7.9487L15.8974 11.1282L17.4871 12.7179L22.2564 7.9487L17.4871 3.17948Z"
-                    fill="white" />
-            </svg>
+        <section class="highlights" aria-label="About our classes">
+            <div class="wrap highlight-grid">
+                <div>
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path fill-rule="evenodd" d="M0 2h24v20H0zM2 4v16h20V4z"/>
+                        <path d="M5 7h2v2h2v2h2v2H9v2H7v2H5v-2h2v-2h2v-2H7V9H5zm7 8h7v2h-7z"/>
+                    </svg>
+                    <h2>Beginner friendly</h2>
+                    <p>Start with Scratch and Python. No coding experience needed.</p>
+                </div>
+                <div>
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path fill-rule="evenodd" d="M6 2h6v2h2v6h-2v2H6v-2H4V4h2zm0 2v6h6V4z"/>
+                        <path d="M4 14h10v2h2v2h2v4h-2v-4h-2v-2H4v2H2v4H0v-4h2v-2h2zm12-12h2v2h2v6h-2v2h-2v-2h2V4h-2zm2 12h2v2h2v2h2v4h-2v-4h-2v-2h-2z"/>
+                    </svg>
+                    <h2>Student-led</h2>
+                    <p>Learn from local student volunteers who love to code.</p>
+                </div>
+                <div>
+                    <svg aria-hidden="true" viewBox="0 0 24 24">
+                        <path fill-rule="evenodd" d="M4 2h6v2h4V2h6v2h2v2h2v6h-2v2h-2v2h-2v2h-2v2h-2v2h-4v-2H8v-2H6v-2H4v-2H2v-2H0V6h2V4h2zm0 2v2H2v6h2v2h2v2h2v2h2v2h4v-2h2v-2h2v-2h2v-2h2V6h-2V4h-6v2h-4V4z"/>
+                    </svg>
+                    <h2>Always free</h2>
+                    <p>Volunteers and community support keep every class free for families.</p>
+                </div>
+            </div>
+        </section>
+    </main>
 
-            <div class="typewriter-container">
-                <p class="typewriter-text">empowering communities with free code education.</p>
-                <p class="typewriter-placeholder">empowering communities with free code education.</p>
+    <footer class="site-footer">
+        <div class="wrap footer-bar">
+            <small>&copy; 2026 Freecode Inc.</small>
+            <div class="footer-links">
+                <a href="mailto:freecode.inc@gmail.com">Email <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                <a href="https://www.instagram.com/freecode.inc/" target="_blank" rel="noopener noreferrer">Instagram <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
             </div>
         </div>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSelJuT7Al6Qq04WsKetG44S-pesUxX_6uuuZqAX6NOgiJQ4fA/viewform?usp=dialog"
-            target="_blank">
-            <button id="signup-button"><span>//sign up</span></button>
-        </a>
-    </div>
-
-    <script src="script.js"></script>
+    </footer>
 </body>
-
 </html>

@@ -1,98 +1,141 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
 <head>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap"
-        rel="stylesheet">
-    <title>faq</title>
-    <link rel="stylesheet" href="styles.css" />
-</head>
-
-<body>
-    <nav>
-        <a href="index.html">
-            <span id="icon">
-                <svg height="45" viewBox="0 0 26 21" fill="none" xmlns="http://www.w3.org/2000/svg">
-                    <path fill-rule="evenodd" clip-rule="evenodd"
-                        d="M12.7179 20.6666L0 7.9487L7.9487 0L12.7179 4.76922L17.4871 0L25.4358 7.9487L12.7179 20.6666ZM7.9487 3.17948L3.17948 7.9487L7.9487 12.7179L9.53844 11.1282L6.35896 7.9487L9.53844 4.76922L7.9487 3.17948ZM17.4871 3.17948L15.8974 4.76922L19.0769 7.9487L15.8974 11.1282L17.4871 12.7179L22.2564 7.9487L17.4871 3.17948Z"
-                        fill="black" />
-                </svg>
-            </span>
-        </a>
-        <a href="index.html" id="navbar-brand-text">
-            <span>
-                <p><b>freecode</b></p>
-            </span>
-        </a>
-        <div class="header-text" style="font-size: 27px;">
-            <a href="about.html">
-                <span>&lt; about &gt;</span>
-            </a>
-            <a href="team.html">
-                <span>&lt; team &gt;</span>
-            </a>
-            <a href="https://docs.google.com/forms/d/e/1FAIpQLSelJuT7Al6Qq04WsKetG44S-pesUxX_6uuuZqAX6NOgiJQ4fA/viewform?usp=dialog" target="_blank">
-                <span>&lt; sign up &gt;</span>
-            </a>
-            <a href="contact.html">
-                <span>&lt; contact &gt;</span>
-            </a>
-            <a href="FAQ.html">
-                <span>&lt; faq &gt;</span>
-            </a>
-        </div>
-        <button class="hamburger-menu" aria-label="Toggle navigation">
-            <span class="bar"></span>
-            <span class="bar"></span>
-            <span class="bar"></span>
-        </button>
-    </nav>
-
-    <div class="mobile-nav">
-        <a href="about.html"><span>&lt; about &gt;</span></a>
-        <a href="team.html"><span>&lt; team &gt;</span></a>
-        <a href="https://docs.google.com/forms/d/e/1FAIpQLSelJuT7Al6Qq04WsKetG44S-pesUxX_6uuuZqAX6NOgiJQ4fA/viewform?usp=dialog" target="_blank"><span>&lt; sign up &gt;</span></a>
-        <a href="contact.html"><span>&lt; contact &gt;</span></a>
-        <a href="FAQ.html"><span>&lt; faq &gt;</span></a>
-    </div>
-    <div id="big-text">
-        <div id="text-body">
-            <h1 class="typewriter-text">Frequently Asked Questions</h1>
-            
-            <p class="about-text"><b>1. What is Freecode and what is its mission?</b><br>
-Freecode is a nonprofit, student-run organization dedicated to teaching programming and STEM concepts to young learners. Our mission is to give children a head start in their technical journey and spark a lifelong passion for coding.
-<br><br>
-<b>2. Who can join Freecode programs?</b><br>
-Any student interested in learning programming or STEM topics can join. Our programs are designed for beginners, so no prior experience is required.
-<br><br>
-<b>3. Where are Freecode programs currently offered?</b><br>
-Currently, we operate in Howard County, MD, primarily through local libraries. We plan to expand to reach students in more areas in the future.
-<br><br>
-<b>4. How can my child enroll in Freecode programs?</b><br>
-Enrollment is simple! Visit our website or contact us directly to sign up for upcoming classes or workshops. Spaces are limited, so we encourage early registration.
-<br><br>
-<b>5. Are Freecode classes free of charge?</b><br>
-Yes! All Freecode programs are completely free thanks to student volunteers and community support.
-<br><br>
-<b>6. How often are the classes or meetings held?</b><br>
-Classes are typically held weekly, but schedules can vary due to room reservation difficulties in the libraries. We do our best to stay consistent and notify students of any changes in advance.
-<br><br>
-<b>7. How can students or adults volunteer with Freecode?</b><br>
-If you’re interested in volunteering, you can contact us directly to learn about available opportunities. Volunteers help with tutoring, mentorship, organizing events, or supporting program operations.
-<br><br>
-<b>8. What programming languages or STEM topics are taught?</b><br>
-Freecode teaches beginner-friendly programming languages like Python and Scratch, as well as foundational STEM concepts in math, logic, and problem-solving.
-<br><br>
-<b>9. Are there plans to expand Freecode outside Howard County, MD?</b><br>
-Yes! Our goal is to reach any child eager to learn, so we plan to partner with libraries and schools in other areas as resources and volunteers allow.
-<br><br>
-<b>10. How can I stay updated on Freecode events and programs?</b><br>
-You can stay updated by signing up for our newsletter, following us on social media, or checking our website regularly for announcements about classes, workshops, and special events.</p>
-        </div>
-    </div>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Frequently asked questions | Freecode</title>
+    <meta name="description" content="Find out how to enroll, where free coding classes meet, what children learn and how to volunteer with Freecode.">
+    <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
     <script src="script.js"></script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="wrap site-bar">
+            <a class="brand" href="index.html" aria-label="Freecode home">
+                <img src="assets/mark.svg" width="40" height="32" alt="">
+                freecode
+            </a>
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
+                Menu <span class="menu-icon" aria-hidden="true"></span>
+            </button>
+            <nav id="navigation" aria-label="Main">
+                <div class="nav-links">
+                    <a href="index.html">Home</a>
+                    <a href="about.html">About</a>
+                    <a href="team.html">Team</a>
+                    <a href="FAQ.html" aria-current="page">FAQ</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="false">
+                        <svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M21 13.3A9.3 9.3 0 0 1 10.7 3 9.1 9.1 0 1 0 21 13.3Z"/></svg>
+                        <svg class="sun" aria-hidden="true" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.3 2.3m11.4 11.4L20 20M4 20l2.3-2.3M17.7 6.3 20 4"/>
+                        </svg>
+                        <span>Dark mode</span>
+                    </button>
+                    <a class="button button-small" href="https://docs.google.com/forms/d/e/1FAIpQLSelJuT7Al6Qq04WsKetG44S-pesUxX_6uuuZqAX6NOgiJQ4fA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">
+                        Sign up <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                    </a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+        <div class="wrap page split">
+            <h1>Frequently asked questions</h1>
+            <div class="questions">
+                <details open>
+                    <summary><span aria-hidden="true">01</span>What is Freecode?</summary>
+                    <div class="answer">
+                        <p>Freecode is a student-run nonprofit that teaches children programming and STEM skills. We want to give young learners a head start and spark a lasting interest in coding.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary><span aria-hidden="true">02</span>Who can join?</summary>
+                    <div class="answer">
+                        <p>Any student interested in programming or STEM can join. We design our classes for beginners, so your child doesn’t need any previous coding experience.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary><span aria-hidden="true">03</span>Where do classes take place?</summary>
+                    <div class="answer">
+                        <p>We currently teach in Howard County, Maryland, primarily at local libraries.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary><span aria-hidden="true">04</span>How do I sign up my child?</summary>
+                    <div class="answer">
+                        <p>Fill out our registration form or contact us about upcoming classes and workshops. Space is limited, so we encourage you to sign up early.</p>
+                        <a class="text-link" href="https://docs.google.com/forms/d/e/1FAIpQLSelJuT7Al6Qq04WsKetG44S-pesUxX_6uuuZqAX6NOgiJQ4fA/viewform?usp=dialog" target="_blank" rel="noopener noreferrer">
+                            Sign up <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </a>
+                    </div>
+                </details>
+                <details>
+                    <summary><span aria-hidden="true">05</span>Are all classes free?</summary>
+                    <div class="answer">
+                        <p>Yes. Thanks to our volunteers and community support, families can attend every Freecode program for free.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary><span aria-hidden="true">06</span>How often do classes meet?</summary>
+                    <div class="answer">
+                        <p>We usually meet once a week. The schedule depends on library room availability, and we do our best to let families know in advance if it changes.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary><span aria-hidden="true">07</span>How can I volunteer?</summary>
+                    <div class="answer">
+                        <p>Students and adults can tutor, mentor, organize events or help run the program. Contact us to ask about current opportunities.</p>
+                        <a class="text-link" href="contact.html">
+                            Contact us <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h20m-8-8 8 8-8 8"/></svg>
+                        </a>
+                    </div>
+                </details>
+                <details>
+                    <summary><span aria-hidden="true">08</span>What do you teach?</summary>
+                    <div class="answer">
+                        <p>Students learn the basics of programming with Scratch and Python. We also explore math, logic and problem-solving through hands-on projects.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary><span aria-hidden="true">09</span>Will Freecode expand beyond Howard County?</summary>
+                    <div class="answer">
+                        <p>Yes. As volunteers and resources become available, we plan to partner with libraries and schools in other areas so more children can join.</p>
+                    </div>
+                </details>
+                <details>
+                    <summary><span aria-hidden="true">10</span>How can I hear about upcoming events?</summary>
+                    <div class="answer">
+                        <p>Sign up for our newsletter, check this site or follow us on Instagram for class, workshop and event announcements.</p>
+                        <a class="text-link" href="https://www.instagram.com/freecode.inc/" target="_blank" rel="noopener noreferrer">
+                            Follow on Instagram <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg>
+                        </a>
+                    </div>
+                </details>
+            </div>
+            <div class="aside">
+                <p>Still have a question?</p>
+                <a class="text-link" href="contact.html">
+                    Contact us <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M2 12h20m-8-8 8 8-8 8"/></svg>
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="wrap footer-bar">
+            <small>&copy; 2026 Freecode Inc.</small>
+            <div class="footer-links">
+                <a href="mailto:freecode.inc@gmail.com">Email <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+                <a href="https://www.instagram.com/freecode.inc/" target="_blank" rel="noopener noreferrer">Instagram <svg class="arrow" aria-hidden="true" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+            </div>
+        </div>
+    </footer>
 </body>
+</html>
